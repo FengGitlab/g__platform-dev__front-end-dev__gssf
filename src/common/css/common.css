@@ -1,0 +1,79 @@
+* {
+  box-sizing: border-box;
+  font-family: "Microsoft Yahei", "PingFang", "Noto Sans";
+  font-size: 16px;
+  margin: 0;
+  padding: 0;
+}
+
+.fa {
+  color: #666;
+}
+
+@keyframes fade-in-down {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes fade-in {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.mx-datepicker {
+  width: 100% !important;
+}
+
+.mx-datepicker-popup {
+  border-radius: 4px !important;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.2) !important;
+  border: none !important;
+  background-color: #fff !important;
+  animation: fade-in-down 0.2s ease-out;
+  left: 0 !important;
+  top: 30px !important;
+  position: absolute !important;
+  margin: 0 !important;
+  z-index: 10;
+}
+
+.mx-datepicker-popup .cell {
+  border-radius: 2px;
+}
+
+.mx-input-wrapper {
+  width: 100%;
+}
+
+.mx-input {
+  width: 100% !important;
+  border: none !important;
+  background-color: #eee !important;
+  line-height: 30px !important;
+  font-size: 1rem !important;
+  height: 30px !important;
+  box-shadow: none !important;
+  border-radius: 2px !important;
+  padding: 0 30px 0 10px !important;
+  color: #000;
+}
+
+.mx-input-append {
+  display: none !important;
+}
+
+.mx-panel-date td,
+.mx-panel-date th {
+  line-height: 30px;
+}
